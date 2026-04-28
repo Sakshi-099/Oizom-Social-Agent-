@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+oizom_posts.db
+.DS_Store
+venv/
